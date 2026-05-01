@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# User-specific files
+*.user
+*.userprefs
+*.suo
+.vs/
+.vscode/
+
+# User secrets
+secrets.json
+
+# Dependency directories
+.packages/
+*.nupkg
+
+# IDE settings
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.local
+appsettings.Development.json
