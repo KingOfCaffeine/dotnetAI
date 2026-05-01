@@ -47,7 +47,7 @@ try
 
     // Example: Send SMS message
     // TO SEND: Update the phone number below with the recipient's E.164 formatted phone number (e.g., +1555123456)
-    const string toPhoneNumber = "+12602052990"; // Replace with recipient's phone number in E.164 format
+    const string toPhoneNumber = "+12605551234"; // Replace with recipient's phone number in E.164 format
     const string messageContent = "Hello! This is a test message from Azure Communication Services.";
 
     logger.LogInformation("Sending SMS from {FromPhoneNumber} to {ToPhoneNumber}", fromPhoneNumber, toPhoneNumber);
